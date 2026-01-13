@@ -1,0 +1,11 @@
+{
+    "name": "@collab/server",
+    "private": true,
+    "version": "0.0.1",
+    "type": "module",
+    "scripts": {
+        "dev": "tsc -w -p tsconfig.json",
+        "build": "tsc -p tsconfig.json",
+        "start": "node dist/index.js"
+    }
+}

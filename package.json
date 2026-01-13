@@ -1,0 +1,12 @@
+{
+    "name": "collab-mvp",
+    "private": true,
+    "workspaces": [
+        "server",
+        "client",
+        "packages/*"
+    ],
+    "devDependencies": {
+        "typescript": "^5.9.3"
+    }
+}
